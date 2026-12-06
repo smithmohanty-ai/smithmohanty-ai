@@ -5,7 +5,7 @@ I lead product for agentic AI platforms at Iron Mountain, on the AI platform beh
 ## What I work on
 
 - Agent platform: long-running orchestration with failure recovery, human-in-the-loop handoff, PII redaction, bring-your-own-model, agent evals, MCP tools behind governed interfaces, and A2A between agents.
-- Document AI: I took a low-code IDP product (traditional ML and GenAI) from zero to general availability with a 40–50 person engineering organization. The launch built a multi-million-dollar pipeline in its first quarter.
+- Document AI: I took a low-code IDP product (traditional ML and GenAI) from zero to general availability with an engineering organization of 40 to 50 people. The launch built a multi-million-dollar pipeline in its first quarter.
 - Search and chat: RAG and vector retrieval over managed content. For McLaren Racing, the platform enriches a 60-year, 17,000-asset archive for AI search and chat.
 - Marketplaces: I drove the Google Cloud launch of the InSight DXP AI Agent and the Trade Finance agents. I lead AWS and Azure onboarding, including the AI Agent as an MCP connector for Amazon Quick.
 - Inference cost: moving work to small language models, prompt caching, and cost-per-process models, checked against accuracy and straight-through-processing benchmarks.
@@ -14,7 +14,7 @@ In 2026 the platform had its first placements in the Gartner Magic Quadrant for 
 
 ## How I work
 
-I start from the customer's process and measure before launch. Controls such as review queues, redaction and audit trails go into the platform, not into the prompt. When the same deployment gap shows up at two customers, it goes on the roadmap.
+I start from the customer's process and measure before launch. Controls such as review queues, redaction and audit trails are built into the platform itself. When the same deployment gap shows up at two customers, it goes on the roadmap.
 
 ## Projects here
 
